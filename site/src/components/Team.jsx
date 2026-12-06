@@ -2,17 +2,16 @@ import { motion } from 'framer-motion'
 import { SectionGrid, Reveal, SectionTitle, Lane, HeadingPanel, ease } from './ui.jsx'
 
 const FOUNDERS = [
-  { name: 'Himalay Singh', role: 'Product Designer', photo: '/founders/himalay.webp', pos: '50% 16%', bio: 'A product designer with a sharp eye for detail, using AI as leverage to craft smoother, more intuitive customer experiences.' },
-  { name: 'Deepanjali Singh', role: 'Product Strategy & Design', photo: '/founders/deepanjali.webp', pos: '50% 18%', bio: 'A product strategy and design expert who works closely with every project to define its design direction, fluent in both AI and design.' },
-  { name: 'Sunny Gupta', role: 'Product Expert', photo: '/founders/sunny.webp', pos: '50% 6%', bio: 'A product expert who takes ideas from zero to one, shaping products from scratch and scaling them with clarity and purpose.' },
+  { name: 'Himalay Singh', role: 'Product Designer', photo: '/founders/himalay.webp', pos: '50% 10%', bio: 'A product designer with a sharp eye for detail, using AI as leverage to craft smoother, more intuitive customer experiences.' },
+  { name: 'Deepanjali Singh', role: 'Product Strategy & Design', photo: '/founders/deepanjali.webp', pos: '50% 10%', bio: 'A product strategy and design expert who works closely with every project to define its design direction, fluent in both AI and design.' },
+  { name: 'Sunny Gupta', role: 'Product Expert', photo: '/founders/sunny.webp', pos: '50% 0%', bio: 'A product expert who takes ideas from zero to one, shaping products from scratch and scaling them with clarity and purpose.' },
 ]
 
-/* founder portrait with subtle frame brackets */
+/* founder portrait */
 function Portrait({ name, photo, pos }) {
   return (
     <div className="tm-photo tm-photo-real">
       <img className="tm-img" src={photo} alt={name} style={{ objectPosition: pos }} loading="lazy" />
-      <span className="br br-tl" /><span className="br br-tr" /><span className="br br-bl" /><span className="br br-br" />
     </div>
   )
 }
@@ -20,7 +19,7 @@ function Portrait({ name, photo, pos }) {
 export default function Team() {
   return (
     <section id="founders" className="sec sec-team drop-l" data-section="team" aria-labelledby="founders-title">
-      <SectionGrid rows={[160, 336, 836]} lines={[215, 603.7, 992.3]} />
+      <SectionGrid rows={[160, 336, 946]} lines={[215, 603.7, 992.3]} />
       <Lane id="team" drop="l" index="06" label="Founders" />
 
       <HeadingPanel id="founders-title" text="FOUNDERS" className="tm-panel" />
