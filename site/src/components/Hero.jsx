@@ -21,7 +21,7 @@ import { CALL } from '../lib/site.js'
 */
 const NAV = [
   ['The Challenge', 'challenge'], ['Why RustyRobo', 'why'], ['Process', 'process'],
-  ['Deliverables', 'deliverables'], ['Founders', 'founders'], ['FAQ', 'faq'],
+  ['Deliverables', 'deliverables'], ['Experience', 'experience'], ['FAQ', 'faq'],
 ]
 const ease = [0.16, 1, 0.3, 1]
 

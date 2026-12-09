@@ -7,7 +7,7 @@ import { EMAIL, CALL, DELIVERABLES } from '../lib/site.js'
 /* CTA + footer (content: ikai.digital) */
 const NAV = [
   ['Home', '#top'], ['The Challenge', '#challenge'], ['Deliverables', '#deliverables'],
-  ['Founders', '#founders'], ['FAQ', '#faq'], ['Contact', '#contact'],
+  ['Experience', '#experience'], ['FAQ', '#faq'], ['Contact', '#contact'],
 ]
 
 /* what you receive: a slow continuous ticker (two copies, the second hidden from AT) */
